@@ -2,6 +2,13 @@
 
 A free equaliser that makes music sound better on your whole computer, for Mac and Windows.
 
+## Download
+
+- **Mac:** [Download Apricot Sound for Mac](https://github.com/a-groenning/apricot-sound/releases/latest/download/Apricot-Sound-Mac-Installer.dmg) (macOS 14.2 or newer)
+- **Windows:** [Download Apricot Sound for Windows](https://github.com/a-groenning/apricot-sound/releases/latest/download/Apricot-Sound-Windows-Installer.exe) (64-bit Windows 10 or 11)
+
+These links always give you the newest version. The first time you open it, your computer warns that it cannot check the app, because it is made by one person and not registered with Apple or Microsoft. The guides below show how to open it anyway, step by step.
+
 ## Guides
 
 Each guide has two parts: how to install Apricot Sound, and how to use an equaliser if you have never used one before.
@@ -11,6 +18,8 @@ Each guide has two parts: how to install Apricot Sound, and how to use an equali
 
 ## Updates
 
-This page also holds the release files. Apricot Sound checks here once a day for a newer version and offers to install it; every update is checked against a signature before anything changes.
+Once installed, Apricot Sound checks here once a day for a newer version and offers to install it. Every update is checked against a signature before anything changes, and your own presets are kept.
 
-To install for the first time, use the file you were sent and follow the guide above. Questions or ideas: choose "Send feedback" in the Apricot Sound menu.
+The Windows version includes Equalizer APO 1.4.2, unchanged (GNU GPL version 2; source code: https://sourceforge.net/projects/equalizerapo/).
+
+Questions or ideas: choose "Send feedback" in the Apricot Sound menu.
