@@ -18,6 +18,8 @@ Each guide has two parts: how to install Apricot Sound, and how to use an equali
 
 ## Updates
 
+See [what's new in each version](CHANGELOG.md).
+
 Once installed, Apricot Sound checks here once a day for a newer version and offers to install it. Every update is checked against a signature before anything changes, and your own presets are kept.
 
 The Windows version includes Equalizer APO 1.4.2, unchanged (GNU GPL version 2; source code: https://sourceforge.net/projects/equalizerapo/).
